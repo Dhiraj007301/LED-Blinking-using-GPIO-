@@ -56,10 +56,3 @@ The LED turns **ON for 1 second** and **OFF for 1 second** continuously using a 
 7. Wait for 1 second.
 8. Repeat forever.
 
----
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** and is free to use for learning and educational purposes.
