@@ -1,4 +1,4 @@
-# 🔌 LED Blinking using 
+# 🔌 LED Blinking 
 
 A beginner-friendly **Embedded C / Arduino project** that toggles an LED connected to a GPIO pin every **1 second**.  
 This project helps in understanding **GPIO control**, **delays**, and **basic microcontroller programming**.
